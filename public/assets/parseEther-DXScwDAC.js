@@ -1,0 +1,1 @@
+import{Xt as e}from"./call-DfcZWt6E.js";function t(t,n=`wei`){return e(t,n)}export{t};

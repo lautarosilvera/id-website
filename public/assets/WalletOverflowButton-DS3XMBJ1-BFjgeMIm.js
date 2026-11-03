@@ -1,0 +1,1 @@
+import{n as e}from"./react-C49Qu-3M.js";import{t}from"./wallet-sp1sSAtC.js";import{m as n,s as r,t as i}from"./useActiveWallet-D7SCMMU3-X799Jo-t.js";var a=e(),o=({onClick:e,text:o})=>(0,a.jsxs)(r,{onClick:e,children:[(0,a.jsx)(n,{children:(0,a.jsx)(t,{})}),(0,a.jsx)(i,{children:o})]});export{o as t};

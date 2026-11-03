@@ -1,0 +1,1 @@
+export{n as UniversalProvider}from"./dist-DUY2KH3p.js";
