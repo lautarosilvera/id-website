@@ -1,6 +1,6 @@
 {
   "rewrites": [
-    { "source": "/api/(.*)", "destination": "https://bb84.fun/api/$1" },
+    { "source": "/api/(.*)", "destination": "https://nexq.fun/api/$1" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }

@@ -6,14 +6,14 @@ export default defineConfig({
     port: 5176,
     strictPort: true,
     proxy: {
-      "/api": { target: "https://bb84.fun", changeOrigin: true },
+      "/api": { target: "https://nexq.fun", changeOrigin: true },
     },
   },
   preview: {
     port: 5176,
     strictPort: true,
     proxy: {
-      "/api": { target: "https://bb84.fun", changeOrigin: true },
+      "/api": { target: "https://nexq.fun", changeOrigin: true },
     },
   },
   build: {
