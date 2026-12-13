@@ -1,8 +1,8 @@
 # Quantum IDs
 
-The Quantum ID app. Mint and manage `.quantum` names, Falcon-512 keys, and the ID wallets.
+Connect a wallet on BNB Smart Chain testnet and check a `.quantum` label.
 
-Live target: [id.nexq.pro](https://id.nexq.pro). Chain calls go to `/api` on this site, and Vercel forwards them to `https://nexq.fun/api`. That API only allows a browser to call it directly from `https://id.nexq.pro`, so the proxy is what lets this copy run on your own domain.
+The name contract and the ML-DSA-44 account factory are not deployed, so the page does not send a mint.
 
 ```bash
 npm install
@@ -11,8 +11,4 @@ npm run dev
 
 Opens at http://localhost:5176.
 
-```bash
-npm run build
-```
-
-Deploy the `dist` folder on Vercel, then point `id.nexq.pro` at that project. Client-side routes (`/home`, `/name/...`) fall back to `index.html`.
+The wallet must speak EIP-1193. Chain id 97 is `0x61`. Testnet BNB is tBNB.
