@@ -1,6 +1,6 @@
 {
   "rewrites": [
-    { "source": "/api/(.*)", "destination": "https://nexq.fun/api/$1" },
+    { "source": "/api/(.*)", "destination": "https://nexq.45.136.212.172.sslip.io/$1" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }

@@ -1,6 +1,6 @@
 const CHAIN_ID = "0x61";
 const RPC = "https://bsc-testnet.publicnode.com";
-const PROGRAMS_URL = "https://nexq.45.94.82.81.sslip.io/programs";
+const PROGRAMS_URL = "/api/programs";
 const NAME = /^[a-z0-9](?:[a-z0-9-]{0,30}[a-z0-9])?$/;
 const SEL = {
   available: "0x0c3f3cfb",

@@ -6,14 +6,14 @@ export default defineConfig({
     port: 5176,
     strictPort: true,
     proxy: {
-      "/api": { target: "https://nexq.fun", changeOrigin: true },
+      "/api": { target: "http://127.0.0.1:8790", rewrite: (path) => path.replace(/^\/api/, "") },
     },
   },
   preview: {
     port: 5176,
     strictPort: true,
     proxy: {
-      "/api": { target: "https://nexq.fun", changeOrigin: true },
+      "/api": { target: "http://127.0.0.1:8790", rewrite: (path) => path.replace(/^\/api/, "") },
     },
   },
   build: {
